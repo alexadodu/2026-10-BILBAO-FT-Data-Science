@@ -143,6 +143,8 @@ def get_by_id():
 
 	[127.0.0.1:5000/api/v2/resources/book?id=2](http://127.0.0.1:5000/api/v2/resources/book?id=2)
 
+![1797240485112](image/Taller_Flask_local/1797240485112.png)
+
 4. Si quisiésemos subir a la BD algún libro, realizaremos un POST:
 
 ```python
